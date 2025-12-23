@@ -1,0 +1,12 @@
+# Discovery Service Configuration
+# This service runs on port 8761 (Eureka default port)
+server:
+  port: 8761
+
+# Eureka Server Configuration
+eureka:
+  client:
+    # This instance should not register itself with Eureka (it IS the registry)
+    register-with-eureka: false
+    # This instance should not fetch registry information (it IS the registry)
+    fetch-registry: false
